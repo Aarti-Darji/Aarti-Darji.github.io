@@ -149,6 +149,22 @@
   ],
   "publications": [
     {
+      "name": "SegPFN: Training-Free In-Context Segmentation with Tabular Prior-Data Fitted Networks",
+      "publisher": "arXiv preprint arXiv:2611.32045",
+      "releaseDate": "2026-11-01",
+      "url": "https://arxiv.org/abs/2611.32045",
+      "summary": "With Jiajian Ma, Yihao Qiao, Ke Chen, Kaiyue Feng, Wushuang Rui, Abhishek Jha, and Yiqiu Shen.",
+      "type": "Paper"
+    },
+    {
+      "name": "RoFE: Rotated Frozen Embeddings for Low-Data Multimodal Tabular Learning",
+      "publisher": "arXiv preprint arXiv:2611.31049",
+      "releaseDate": "2026-11-01",
+      "url": "https://arxiv.org/abs/2611.31049",
+      "summary": "With Yihao Qiao, Jiajian Ma, Wushuang Rui, Abhishek Jha, and Yiqiu Shen.",
+      "type": "Paper"
+    },
+    {
       "name": "Multimodal Pathology Image Search Between H&E Slides and Multiplexed Immunofluorescent Images",
       "publisher": "IEEE Conference on Computational Intelligence in Bioinformatics and Computational Biology (CIBCB) 2024",
       "releaseDate": "2024-07-01",
