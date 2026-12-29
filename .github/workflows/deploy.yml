@@ -12,6 +12,7 @@ on:
       - "**.liquid"
       - "**/*.md"
       - "**.yml"
+      - "**.bib"
       - "!.github/workflows/axe.yml"
       - "!.github/workflows/broken-links.yml"
       - "!.github/workflows/deploy-docker-tag.yml"
@@ -36,6 +37,7 @@ on:
       - "**.liquid"
       - "**/*.md"
       - "**.yml"
+      - "**.bib"
       - "!.github/workflows/axe.yml"
       - "!.github/workflows/broken-links.yml"
       - "!.github/workflows/deploy-docker-tag.yml"
@@ -64,7 +66,7 @@ jobs:
       - name: Setup Ruby
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: "3.2.2"
+          ruby-version: "3.2"
           bundler-cache: true
       - name: Update _config.yml ⚙️
         uses: fjogeleit/yaml-update-action@main
